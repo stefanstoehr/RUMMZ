@@ -86,6 +86,7 @@
     .closing p { margin: 20px auto 28px; color: var(--muted); }
     .pricing-card { border: 1px solid var(--line); border-radius: 8px; padding: 32px; }
     .pricing-card.featured { border: 2px solid var(--yellow); background: #fffbf0; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; max-width: 900px; margin-inline: auto; }
     .pricing-price { font-size: 2.2rem; font-weight: 750; margin: 20px 0; }
     .pricing-price-featured { color: var(--ink); }
     .pricing-price-free { color: var(--yellow); }
@@ -104,6 +105,7 @@
       .intro { padding-block: 70px; }
       .section-heading { margin-bottom: 32px; }
       .features { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; }
       .feature, .feature + .feature { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
       .feature-number { margin-bottom: 12px; }
       .feature p { max-width: none; }
@@ -257,7 +259,7 @@
             <h2 id="pricing-title" style="margin-inline: auto;">Preismodell für RUMMZ</h2>
             <p style="max-width: 650px; margin-inline: auto; color: var(--muted);">RUMMZ ist kostenlos nutzbar – auch für kommerzielle Dienstleistungen.</p>
           </div>
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; max-width: 900px; margin-inline: auto;">
+          <div class="pricing-grid">
             <div style="border: 1px solid var(--line); border-radius: 8px; padding: 32px; background: #fafafa;">
               <h3 style="margin-top: 0;">Selber machen</h3>
               <div style="font-size: 2.2rem; font-weight: 750; margin: 20px 0; color: var(--yellow);">€ 0*</div>
