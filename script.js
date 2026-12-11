@@ -232,7 +232,7 @@ function showIfcDownloadOverlay() {
 /**
  * Shows a full-screen waiting overlay while a long-running synchronous
  * task (e.g. rebuilding all cards/maps after a JSON import) is in progress.
- * The image is preloaded on page load (see index.html), so it is already
+ * The image is preloaded on page load (see app.html), so it is already
  * cached by the browser and renders instantly here.
  */
 function showWaitOverlay() {
@@ -1563,7 +1563,7 @@ function initialRender() {
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
                     <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
-                        <span style="color: #a1a1a1;">
+                        <span>
                             Koordinaten selber eingeben
                         </span>
                     </div>
@@ -1571,7 +1571,7 @@ function initialRender() {
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
                     <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
-                        <span style="color: #a1a1a1;">
+                        <span>
                             Tiefenpositionen flexibilisieren
                         </span>
                     </div>
@@ -1579,13 +1579,13 @@ function initialRender() {
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
                     <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
-                        <span style="color: #a1a1a1;">
+                        <span">
                             Autofill-Optionen
                         </span>
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Wasserstände abbilden
@@ -1593,7 +1593,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Add-Data-Optionen (DIN)
@@ -1601,7 +1601,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Geometrieabschrägungen
@@ -1609,7 +1609,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             DGM-Verschnitt in IFC
@@ -1625,7 +1625,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754"></i>
                     <div id="guide">
                         <span>
                             OSM-Overlay in Vorschau
@@ -1633,7 +1633,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             DGM-Verschnitt in Vorschau
@@ -1649,7 +1649,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Switch Plane/DGM-Surface
@@ -1657,7 +1657,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Dynamisches Bohrungs-Icon
@@ -1713,7 +1713,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Bohrprofile/Volumen switchen
@@ -1721,7 +1721,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Transparenz-/Abstands-Regler
@@ -1729,7 +1729,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Bohrungsdurchmesser-Regler
@@ -1793,7 +1793,7 @@ function initialRender() {
                     </div>
                 </li>
                 <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start;">
-                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em;"></i>
+                    <i class="bi bi-check-circle" style="margin-right: 0.5rem; font-size: 1.2em; color: #198754;"></i>
                     <div id="guide">
                         <span>
                             Marker-Übernahme in Maps

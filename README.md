@@ -29,6 +29,8 @@ Preisträger 12/2025 – Dr. Stefan Weiße Stiftung, Dresden
 
 RUMMZ ist eine smarte Single-Page-Webanwendung (SPA), die kommunale Verwaltungen bei der digitalen Transformation im Bereich der Baugrunduntersuchung unterstützt. Ab 2026 müssen öffentliche Infrastrukturprojekte BIM-konform geplant werden. RUMMZ ermöglicht die schnelle, normgerechte und digitale Umwandlung geotechnischer Baugrundinformationen in das IFC4-Format.
 
+Die [Landing-Page](index.html) ist der Einstieg auf der Website. Von dort führt der Link zur Web-App in [app.html](app.html).
+
 ---
 
 ## 🚀 Ziel
