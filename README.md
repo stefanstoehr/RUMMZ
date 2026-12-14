@@ -128,13 +128,7 @@ RUMMZ bietet:
 ## 👤 Kontakt
 
 **Stefan Stoehr, M.A., B.Sc.**  
-buildingSMART Professional Certification – Foundation (VDI/bS-MT 2552 8.1.)  
-
-Brandenburgische Technische Universität Cottbus-Senftenberg (BTU)
-
-Konrad-Wachsmann-Allee 13
-
-03046 Cottbus  
+buildingSMART Professional Certification – Foundation (VDI/bS-MT 2552 8.1.) 
 
 - Website: https://rummz.de  
 - E-Mail: dev@rummz.de  
