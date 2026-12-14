@@ -62,7 +62,7 @@
     .visual-top { border-bottom: 1px solid rgba(255,255,255,.12); }
     .visual-bottom { border-top: 1px solid rgba(255,255,255,.12); }
     .visual img { display: block; width: 100%; height: auto; }
-    .visual-bottom span:last-child { color: var(--yellow); }
+    .visual-bottom { color: var(--yellow); }
     .intro { padding-block: 100px 88px; }
     .section-heading { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 48px; margin-bottom: 48px; }
     .section-heading .eyebrow, .workflow .eyebrow { color: #806000; }
@@ -145,9 +145,9 @@
           <p class="hero-note">Open Source &nbsp;·&nbsp; Browserbasiert &nbsp;·&nbsp; GIS-kompatibel &nbsp;·&nbsp; IFC4-/JSON-Export</p>
         </div>
         <div class="visual">
-          <div class="visual-top"><span>RUMMZ IFC4</span><span>mit Blender importiert</span></div>
+          <div class="visual-top"><span>RUMMZ IFC4</span><span>Blender-Import</span></div>
           <img src="Blender1.png" alt="Bodenschichtenmodell in Blender mit RUMMZ-IFC-Projektansicht">
-          <div class="visual-bottom"><span>Vom Text zu BIM &nearr;</span><span>DSGVO-/ISO-/DIN-konform</span></div>
+          <div class="visual-bottom"><a href="Standard.ifc" download>DOWNLOAD IFC4</a><a href="DIN-ISO.ifc" download>DOWNLOAD IFC4+</a></div>
         </div>
       </section>
   </div>
@@ -179,7 +179,9 @@
       </section>
       <div style="background: var(--ink); padding-block: 60px;">
         <div class="wrap" style="text-align: center;">
-          <img src="ScreenshotRUMMZ1.png" alt="RUMMZ App Screenshot - Bodenschichtenmodell mit Dashboard-Visualisierung" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+          <div class="visual-top"><span>RUMMZ GUI</span><span>Standard-Beispiel</span></div>
+          <img src="Screenshot_minimal.png" alt="RUMMZ App Screenshot - Bodenschichtenmodell mit Dashboard-Visualisierung Stufe 1" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+          <div class="visual-bottom"><a href="Standard.json" download>DOWNLOAD JSON</a><a href="Standard.ifc" download>DOWNLOAD IFC4</a></div>
         </div>
       </div>
       <section class="workflow" id="workflow" aria-labelledby="processing-title">
@@ -203,7 +205,9 @@
       </section>
       <div style="background: var(--ink); padding-block: 60px;">
         <div class="wrap" style="text-align: center;">
-          <img src="ScreenshotToolbar.png" alt="RUMMZ IFC4 Modell in Blender - 3D Bodenschichtenmodell mit farbcodierten Schichten" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+          <div class="visual-top"><span>RUMMZ GUI</span><span>DIN/ISO-Beispiel</span></div>
+          <img src="Screenshot-DIN-ISO.png" alt="RUMMZ IFC4 Modell in Blender - 3D Bodenschichtenmodell mit farbcodierten Schichten" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+          <div class="visual-bottom"><a href="DIN-ISO.json" download>DOWNLOAD JSON+</a><a href="DIN-ISO.ifc" download>DOWNLOAD IFC4+</a></div>
         </div>
       </div>
       <section class="intro wrap" id="vorteile" aria-labelledby="benefits-title">
