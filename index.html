@@ -120,8 +120,9 @@
       <nav class="nav" aria-label="Hauptnavigation">
         <a class="brand" href="#start" aria-label="RUMMZ Startseite"><img src="Bild_Wort_Pylon_RUMMZ_gold.svg" alt=""></a>
         <div class="nav-links">
-          <a href="#leistungen">Leistungen</a>
+          <a href="#leistungen">Software</a>
           <a href="#workflow">Workflow</a>
+          <a href="#entwicklung">Entwicklung</a>
           <a href="#vorteile">Vorteile</a>
           <a href="#preis">Preis</a>
           <a href="#roadmap">Roadmap</a>
@@ -210,6 +211,53 @@
           <div class="visual-bottom"><a href="DIN-ISO.json" download>DOWNLOAD JSON+</a><a href="DIN-ISO.ifc" download>DOWNLOAD IFC4+</a></div>
         </div>
       </div>
+      
+      <section class="intro wrap" id="entwicklung" aria-labelledby="features-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Open BIM-Programmierung</p>
+            <h2 id="features-title">BIM-Software individualisiert entwickeln.</h2>
+          </div>
+          <p>RUMMZ plant, entwickelt und setzt Produktivsysteme um für Gutachter, Planende und Behörden. GIS, CAD, WEB, DEV und BIM - zertifiziert nach VDI 2552 unterstützt RUMMZ die Digitalisierung des Baugrunds.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-number"><h3>01 / Georeferenzierung</h3></span>
+            <p>Für die Georeferenzierung des 3D-BIM-Baugrundmodells stehen verschiedene Koordinatensystem zur Auswahl. Der erste Bohrpunkt dient als Referenzpunkt für die Georeferenzierung. Ihre IFC-Datei enthält eine optionale Geometrie, die auf diesen Referenzpunkt zeigt, um den Punkt optisch schnell zu erkennen.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number"><h3>02 / Projektion</h3></span>
+            <p>Die Längen- und Breitengrade werden für das 3D-BIM-Baugrundmodell in Meter umgerechnet, basierend auf dem Referenzpunkt. Für linienhafte oder großflächige Strukturen (z.B. Straßen, Trassen) muss die Erdkrümmung berücksichtigt werden. Dieses Feature wird 2027 integriert.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number"><h3>03 / Transformation</h3></span>
+            <p>Jeder Bohrkern ist standardmäßig auf einen Durchmesser von einem Meter eingestellt, um eine bessere optische Darstellung zu gewährleisten. Zur Verbindung der Koordinatenpunkte wird die Delaunay-Triangulation verwendet, um aus diskreten Punktdaten geschlossene Flächengeometrien zu erzeugen.</p>
+          </article>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="feature-number"><h3>04 / Segmentierung</h3></span>
+            <p>Die Ausdehnungsgeometrien basieren auf einem Voronoi-Diagramm, das die Umgebung in logisch getrennte Einflussbereiche segmentiert.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number"><h3>05 / Begrenzung</h3></span>
+            <p>Eine Bounding-Box (Minimum 20 Meter) mit einem Skalierungsfaktor von 1.5 begrenzt die räumliche Ausdehnung der Zellen und sorgt für eine kontrollierte Darstellung innerhalb der Szene.</p>
+          </article>
+          <article class="feature">
+            <span class="feature-number"><h3>06 / Raster</h3></span>
+            <p>Das Raster (Gitternetzlinien bzw. Grid) in der 3D-Szene des Dashboards dient lediglich zur räumlichen Orientierung. Es entspricht der horizontalen Fläche der Bounding-Box und ist standardmäßig in 5×5 Segmente unterteilt. Die vertikale Position des Grids liegt mittig zwischen dem höchsten Punkt der obersten Schicht und dem tiefsten Punkt der untersten Schicht.</p>
+          </article>
+        </div>
+      </section>
+
+      <div style="background: var(--ink); padding-block: 60px;">
+        <div class="wrap" style="text-align: center;">
+          <div class="visual-top"><span>RUMMZ IFC4</span><span>INTEROPERABILITÄT</span></div>
+          <img src="Dev4u.png" alt="Von RUMMZ nach Eigenentwicklung - Integration von Bodenschichtenmodellen in Eigenentwicklungen" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+           <div class="visual-bottom"><a>IMPORT NACH EIGENES SYSTEM</a></div>
+        </div>
+      </div>
+
       <section class="intro wrap" id="vorteile" aria-labelledby="benefits-title">
         <div class="section-heading">
           <div>
@@ -263,7 +311,7 @@
       <div style="background: var(--ink); padding-block: 60px;">
         <div class="wrap" style="text-align: center;">
           <div class="visual-top"><span>RUMMZ IFC4</span><span>INTEROPERABILITÄT</span></div>
-          <img src="RUMMZzuARCGIS.png" alt="Von RUMMZ zu ArcGIS - Integration von Bodenschichtenmodellen in ArcGIS Pro" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
+          <img src="ARCGIS1.png" alt="Von RUMMZ zu ArcGIS - Integration von Bodenschichtenmodellen in ArcGIS Pro" style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);">
            <div class="visual-bottom"><a>IMPORT NACH ARCGIS</a></div>
         </div>
       </div>
